@@ -1,0 +1,197 @@
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 16px;
+  text-align: center;
+}
+
+.center h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.center p {
+  color: #b8b8b8;
+  margin: 0;
+}
+
+.quiz {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px;
+  gap: 24px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.score {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #000000;
+  border-radius: 8px;
+  border: 3px solid #000;
+  background: #fff;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.image {
+  width: 280px;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #000;
+  background: #fff;
+  padding: 16px;
+}
+
+.image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  width: 100%;
+}
+
+.answer {
+  padding: 12px 8px;
+  border: 3px solid #000000;
+  border-radius: 8px;
+  background: #fff;
+  color: #000;
+  font-size: 0.95rem;  font-weight: 700;  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  text-align: center;
+}
+
+.answer:hover:not(:disabled) {
+  background: #c2c2c2;
+  border-color: #000000;
+}
+
+.correct {
+  border-color: #4caf50 !important;
+  background: #1a2e1a !important;
+  color: #4caf50 !important;
+}
+
+.incorrect {
+  border-color: #e53935 !important;
+  background: #2e1a1a !important;
+  color: #e53935 !important;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.button {
+  padding: 12px 32px;
+  background: #fff;
+  color: #000;
+  border: 3px solid #000;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.button:hover {
+  background: #c2c2c2;
+  border-color: #000000;
+}
+
+.yellow {
+  color: #ffd700;
+}
+
+.green {
+  color: #00b050;
+}
+
+.red {
+  color: #ff0000;
+}
+
+.faviconIcon {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 16px;
+  object-fit: contain;
+}
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+
+.backButton {
+  padding: 8px 16px;
+  background: #fff;
+  color: #000;
+  border: 3px solid #000;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  white-space: nowrap;
+}
+
+.backButton:hover {
+  background: #c2c2c2;
+  border-color: #000000;
+}
+
+.confirmDialog {
+  background: #fff;
+  border: 3px solid #000;
+  border-radius: 8px;
+  padding: 32px;
+  max-width: 400px;
+  text-align: center;
+}
+
+.confirmDialog h2 {
+  margin: 0 0 16px 0;
+  color: #000000;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.confirmDialog p {
+  margin: 0 0 24px 0;
+  color: #000000;
+}
+
+.confirmButtons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.confirmButtons .button {
+  flex: 1;
+  min-width: 100px;
+}
